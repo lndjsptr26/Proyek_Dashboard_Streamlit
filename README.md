@@ -106,9 +106,6 @@ Buka alamat yang tampil di terminal (biasanya `http://localhost:8501`).
 
 Kueri SQL berada di folder `queries/` dan dibaca melalui modul `db.py` (koneksi SQLAlchemy, parameter *filter*, dan *cache*).
 
-## Video Penjelasan
-
-Tautan video: `[ISI: tautan YouTube Unlisted / Google Drive]`
 
 ## Pemecahan Masalah Singkat
 
