@@ -8,10 +8,10 @@ Aplikasi ini adalah *dashboard* analitik interaktif berbasis SQL, Python, Stream
 
 | Nama | NIM |
 |---|---|
-| Alodia Velda Ariati |
-| Qurrotul Uyuni | 
-| Restu Nawang Wulan | 
-| Linduaji Saputra |
+| Alodia Velda Ariati |25031030042|
+| Qurrotul Uyuni | 25031030079|
+| Restu Nawang Wulan | 25031030082|
+| Linduaji Saputra |25031030026|
 
 **Dosen pengampu:** Nur Hadi Waryanto, S.Si., M.Eng. dan Thesa Adi Saputra Yusri, M.Cs.
 
